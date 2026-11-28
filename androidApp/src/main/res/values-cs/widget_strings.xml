@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Widget labels and descriptions live here, not in composeResources: the entries in res/xml
+  reference them as @string/… and only Android resources resolve there. Not on Crowdin as a
+  result — these are the few strings the picker reads before any Compose code runs. The Quick
+  Settings tile's label is the same case: the manifest names it, and the tile editor shows it.
+-->
+<resources>
+    <string name="widget_turntable_label">Gramofon</string>
+    <string name="widget_turntable_description">Obal alba s ovládáním přehrávání a přeskakování</string>
+    <string name="widget_playlists_label">Playlisty</string>
+    <string name="widget_playlists_description">Právě hraje s ovládáním nad nedávno přidanými skladbami</string>
+    <string name="widget_insights_label">Statistiky poslechu</string>
+    <string name="widget_insights_description">Doba poslechu, počet přehrání a nejhranější skladby a interpreti za 30 dní</string>
+    <string name="widget_insights_time">doba poslechu</string>
+    <string name="widget_insights_plays">přehrání</string>
+    <string name="widget_insights_top_songs">Nejlepší skladby · 30 dní</string>
+    <string name="widget_insights_top_artists">Nejlepší interpreti · 30 dní</string>
+    <string name="widget_recently_added">Nedávno přidáno</string>
+    <string name="qs_tile_recognize_song">Rozpoznat skladbu</string>
+</resources>
