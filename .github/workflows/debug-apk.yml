@@ -12,6 +12,16 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Enable Czech in SUPPORTED_LANGUAGE
+        run: |
+          python3 -c '
+          p = "core/common/src/commonMain/kotlin/com/maxrave/common/Config.kt"
+          s = open(p, encoding="utf-8").read()
+          s = s.replace("\"Hrvatski\",\n", "\"Hrvatski\",\n            \"Čeština\",\n", 1)
+          s = s.replace("\"hr-HR\",\n", "\"hr-HR\",\n            \"cs-CZ\",\n", 1)
+          open(p, "w", encoding="utf-8").write(s)
+          '
+
       - name: Set up JDK 21
         uses: actions/setup-java@v4
         with:
